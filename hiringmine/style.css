@@ -1,0 +1,482 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-image: url();
+}
+.container{
+    width: 70%;
+    margin: auto;
+    margin-top: 20px;
+}
+body{
+    background-color: rgb(241, 240, 240);
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav2 ul li{
+    display: inline;
+    margin-right: 15px;
+    cursor: pointer;
+}
+.nav1 img{
+    width: 250px;
+}
+span{
+    color: blue;
+}
+.nav3{
+    display: flex;
+    margin-right: 30px;
+}
+.header{
+    display: flex;
+    justify-content: space-evenly;
+    margin: auto;
+    margin-top: 40px;
+    padding-bottom: 120px;
+}
+.headimg img{
+    width: 500px;
+}
+.colur{
+    color: blue;
+}
+.colur1{
+    font-weight: bold;
+}
+.headtext{
+    margin-top: 100px;
+}
+.para{
+    margin-top: 10px;
+}
+.herosec{
+    display: flex;
+    justify-content: center;
+    gap: 55px;
+    margin-top: 30px;
+    padding-bottom: 30px;
+}
+.section1{
+    border: 2px solid rgb(179, 164, 164);
+    width: 40%;
+    padding: 20px;
+    box-shadow: 5px 5px 5px 5px rgba(159, 146, 146, 0.8);
+    border-radius: 20px;
+
+}
+.section1 h1{
+    text-align: center;
+    margin-top: 80px
+}
+.section1 h2{
+    text-align: center;
+    margin-top: 15px
+}
+.section1 h3{
+    text-align: center;
+    margin-top: 10px;
+    font-size: 30px;
+}
+.section2 p{
+    margin-top: 10px;
+}
+
+.headersection2{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 60px;
+    gap: 10px;
+    margin-bottom: 50px;
+}
+.box1{
+    padding: 20px;
+    background-color: pink;
+    border-radius: 20px;
+}
+.box2{
+    padding: 20px;
+    background-color: aquamarine;
+    border-radius: 20px;
+}
+
+.box3{
+    padding: 20px;
+    background-color: yellow;
+    border-radius: 20px;
+}
+.box1 img{
+    margin-left: 70px;
+}
+.box2 img{
+    margin-left: 70px;
+}
+.box3 img{
+    margin-left: 70px;
+}
+.box4 img{
+    margin-left: 70px;
+}
+.box5 img{
+    margin-left: 70px;
+}
+.headersection3{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 60px;
+    gap: 10px;
+    margin-bottom: 80px;
+}
+.box4{
+    padding: 20px;
+    background-color: rgb(201, 196, 200);
+    border-radius: 20px;
+}
+.box5{
+    padding: 20px;
+    background-color: rgb(192, 142, 188);
+    border-radius: 20px;
+}
+.box6{
+    display: none;
+}
+.sidebar{
+    display: flex;
+}
+.side1{
+    width: 60%;
+}
+.side2{
+    width: 40%;
+}
+
+.singleheading h1{
+    margin-top: 80px;
+    margin-bottom: 50px;
+    text-align: center;
+}
+.doubleheading{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 240px;
+    max-width: 1200px;
+    gap: 30px;
+    margin: auto;
+}
+.page1{
+    border: 1px solid rgb(179, 164, 164);
+    min-width: 500px;
+    padding: 20px;
+    box-shadow: 0.1px 0.1px 0.1px 0.1px rgba(159, 146, 146, 0.8);
+    border-radius: 20px;
+    background: #ffffff;
+    margin-bottom: 80px;
+
+}
+
+.doubleheading h4{
+    color: blue;
+    font-size: x-large;
+}
+.doubleheading p{
+    font-size: 17px;
+    line-height: 1.5;
+}
+.containerbottom {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    margin-bottom: 180px;
+}
+
+.card {
+    width: 550px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card h3 {
+    font-size: 20px;
+    padding: 15px;
+    color: #4a24ea;
+}
+
+.card p {
+    padding: 0 15px 20px;
+    color: #444;
+}
+.footerheading{
+    text-align: center;
+}
+.footerheading p{
+    margin-top: 20px;
+    margin-bottom: 50px;
+}
+.emailbox{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 120px;
+}
+.emaildabs input{
+    width: 450px;
+    height: 50px;
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+.password input{
+    width: 905px;
+    height: 50px;
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+.msgbox input{
+    width: 905px;
+    height: 130px;
+    padding: 0px 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+.btn button{
+    width: 120px;
+    height: 40px;
+    background-color: #4a24ea;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 50px;
+}
+button{
+    margin-left: 400px;
+}
+.footer{
+    display: flex;
+    justify-content: space-around;
+    background: linear-gradient(180deg, #4d3bdb 0%, #9747ff 100%);
+    margin: auto;
+    padding-top: 70px;
+    padding-bottom: 30px;
+}
+.foot1 p{
+    color: white;
+}
+.foot1 h4{
+    color: white;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+.foot3{
+    color: white;
+}
+.footend{
+     background: linear-gradient(180deg, #4d3bdb 0%, #9747ff 100%);
+}
+.footend p{
+    text-align: center;
+    color: white;
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+.fb{
+    margin-right: 30px;
+}
+.mes{
+    margin-right: 30px;
+}
+.link{
+    margin-right: 30px;
+}
+@media (max-width: 992px) {
+
+    .container{
+        width: 90%;
+    }
+
+    .navbar{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav2 ul li{
+        display: block;
+        margin-bottom: 10px;
+    }
+
+    .header{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .headimg img{
+        width: 80%;
+    }
+
+    .herosec{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .section1, .section2{
+        width: 90%;
+    }
+
+    .headersection2,
+    .headersection3{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .box1, .box2, .box3, .box4, .box5{
+        width: 90%;
+    }
+
+    .sidebar{
+        flex-direction: column;
+    }
+
+    .side1, .side2{
+        width: 100%;
+    }
+
+    .doubleheading{
+        flex-direction: column;
+        max-width: 100%;
+    }
+
+    .page1{
+        min-width: 100%;
+    }
+
+    .containerbottom{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card{
+        width: 90%;
+    }
+
+    .emaildabs input{
+        width: 100%;
+    }
+
+    .password input,
+    .msgbox input{
+        width: 100%;
+    }
+
+    button{
+        margin-left: 0;
+    }
+
+    .footer{
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+}
+@media (max-width: 576px){
+
+    .nav1 img{
+        width: 180px;
+    }
+
+    .nav2 ul{
+        text-align: center;
+        padding: 0;
+    }
+
+    .header{
+        margin-top: 10px;
+    }
+
+    .headtext h1{
+        font-size: 25px;
+    }
+
+    .headimg img{
+        width: 100%;
+    }
+
+    .section1{
+        padding: 15px;
+    }
+
+    .section1 h1{
+        font-size: 22px;
+        margin-top: 20px;
+    }
+
+    .section1 h3{
+        font-size: 26px;
+    }
+
+    .headersection2 img,
+    .headersection3 img{
+        margin-left: 0;
+        width: 120px;
+    }
+
+    .page1{
+        padding: 15px;
+    }
+
+    .card img{
+        height: 160px;
+    }
+
+    .emailbox{
+        padding: 15px;
+    }
+
+    .btn button{
+        width: 100%;
+    }
+
+    .footer{
+        padding: 30px;
+    }
+}
+@media (max-width: 768px){
+
+    .nav2 ul{
+        display: none; 
+    }
+
+    .nav3{
+        display: block; 
+        font-size: 28px;
+        cursor: pointer;
+    }
+}
+
+@media (min-width: 769px){
+    .nav3{
+        display: none; 
+    }
+}
